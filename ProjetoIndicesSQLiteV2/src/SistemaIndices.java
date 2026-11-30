@@ -77,9 +77,9 @@ public class SistemaIndices {
 
     /** Exibe as opções e deixa a versão visível para a turma. */
     private static void mostrarMenu() {
-        System.out.println("\n=== ÍNDICES DA REPÚBLICA DOS DADOS | v" + VERSAO + " ===");
+        System.out.println("\n=== ÌNDICE DOS ALUNOS CANDIDATOS | v" + VERSAO + " ===");
         System.out.println("1  - Informar total de registros válidos");
-        System.out.println("2  - Informar candidato e quantidade");
+        System.out.println("2  - Informar alunos e quantidade");
         System.out.println("3  - Informar satisfação média");
         System.out.println("4  - Informar quantidade do tema Saúde");
         System.out.println("5  - Mostrar dados atuais e conclusão");
