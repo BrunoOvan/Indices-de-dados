@@ -4,13 +4,13 @@ import java.util.Optional;
 import java.util.Scanner;
 
 /**
- * Sistema Índices 2.0
+ * Sistema Índices 3.0
  *
  * Recebe resultados já calculados, apresenta uma conclusão e preserva cada
  * análise em um banco SQLite. Não há cálculo de índices neste programa.
  */
 public class SistemaIndices {
-    private static final String VERSAO = "2.0.0";
+    private static final String VERSAO = "3.0.0";
     private static final Scanner TECLADO = new Scanner(System.in);
     private static final ResultadoIndicesDAO DAO = new ResultadoIndicesDAO();
     private static ResultadoIndices resultadoAtual = new ResultadoIndices();
